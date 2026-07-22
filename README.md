@@ -34,7 +34,7 @@ Working toward meaningful AI research tomorrow.
 •
 [LinkedIn](https://www.linkedin.com/in/devnarola/)
 •
-Email: **ds.narola2004@gmail.com**
+Email: **devnarola.ai@gmail.com**
 
 </div>
 
